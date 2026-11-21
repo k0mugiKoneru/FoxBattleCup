@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FoxBattleCupのApex Legends大会結果を集計するページです。">
+  <meta name="theme-color" content="#0a1323">
+  <title>大会集計 | FoxBattleCup</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/aggregation.css">
+</head>
+<body class="theme-dark">
+  <a class="skip" href="#content">本文へ移動</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="FoxBattleCup トップ">
+        <img class="brand-image" src="assets/fbc-logo.png" alt="FoxBattleCup 大会公式ロゴ">
+        <span class="brand-words">FOX BATTLE CUP<small>OFFICIAL WEBSITE</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="メニューを開く">☰ <span>MENU</span></button>
+      <nav class="nav" id="site-nav" aria-label="メインメニュー">
+        <a href="index.html">TOP</a><a href="tournaments.html">大会タイトル</a><a href="aggregation.html">大会集計</a>
+        <a href="archive.html">過去開催</a><a href="staff.html">MC・運営</a>
+        <a href="about.html">大会概要</a><a href="entry.html">参加表明</a>
+        <a href="contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero aggregation-hero">
+      <div class="container">
+        <span class="overline">FOX BATTLE CUP <span class="slash">/</span> RESULTS</span>
+        <h1>TOURNAMENT<br>STATS</h1>
+        <p>Stats APIの試合データから、チーム別の順位・キル・大会ポイントを集計します。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container aggregation-layout">
+        <div class="aggregation-main">
+          <section class="agg-panel" aria-labelledby="import-title">
+            <div class="agg-heading"><div><span class="overline">01 / DATA SOURCE</span><h2 id="import-title">試合データを読み込む</h2></div><span class="step-badge">01</span></div>
+            <p class="agg-copy">Stats APIから保存したJSONファイルを選択するか、JSON本文を貼り付けてください。API Tokenの入力欄はありません。</p>
+            <label class="drop-zone" id="drop-zone" for="stats-file">
+              <span class="drop-icon" aria-hidden="true">＋</span>
+              <strong>JSONファイルを選択 / ここへドロップ</strong>
+              <small>対応形式: <code>{ "matches": [...] }</code> または試合配列</small>
+              <input id="stats-file" type="file" accept="application/json,.json">
+            </label>
+            <details class="paste-details"><summary>JSONを直接貼り付ける</summary>
+              <label class="sr-only" for="stats-json">Stats JSON</label>
+              <textarea id="stats-json" rows="7" spellcheck="false" placeholder='{"matches":[{"mid":"...","player_results":[]}]}を貼り付け'></textarea>
+              <button class="btn" id="load-paste" type="button">貼り付けたJSONを読み込む <span aria-hidden="true">→</span></button>
+            </details>
+            <div id="import-status" class="status-line" role="status" aria-live="polite">データ未読み込み</div>
+          </section>
+
+          <section class="agg-panel" aria-labelledby="matches-title">
+            <div class="agg-heading"><div><span class="overline">02 / MATCH SETUP</span><h2 id="matches-title">集計する試合</h2></div><span class="step-badge">02</span></div>
+            <p class="agg-copy">完了済みの試合を大会の試合番号に割り当てます。試合単位でキル上限を指定できます。</p>
+            <div id="match-list" class="empty-state">先にStats JSONを読み込んでください。</div>
+          </section>
+
+          <section class="agg-panel" aria-labelledby="results-title">
+            <div class="agg-heading"><div><span class="overline">03 / STANDINGS</span><h2 id="results-title">大会順位表</h2></div><span class="step-badge">03</span></div>
+            <div class="table-tools">
+              <p id="result-summary" class="agg-copy">試合を選択すると集計結果が表示されます。</p>
+              <div class="tool-buttons">
+                <button class="btn outline" id="download-csv" type="button" disabled>CSV <span aria-hidden="true">↓</span></button>
+                <button class="btn" id="download-png" type="button" disabled>順位表PNG <span aria-hidden="true">↓</span></button>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table class="standings-table">
+                <thead><tr><th scope="col">順位</th><th scope="col">チーム名</th><th scope="col">試合数</th><th scope="col">順位Pt</th><th scope="col">Kills</th><th scope="col">合計Pt</th></tr></thead>
+                <tbody id="standings-body"><tr><td colspan="6" class="table-empty">読み込まれた試合はありません。</td></tr></tbody>
+              </table>
+            </div>
+            <p class="table-note">合計Pt = 順位ポイント + 有効キル数。順位ポイントはALGS形式（1位12pt〜15位1pt）です。</p>
+          </section>
+        </div>
+
+        <aside class="aggregation-aside">
+          <section class="agg-panel scoring-panel" aria-labelledby="scoring-title">
+            <div class="agg-heading"><div><span class="overline">SETTINGS</span><h2 id="scoring-title">集計設定</h2></div></div>
+            <label class="field-label" for="event-name">大会名</label>
+            <input id="event-name" class="text-field" type="text" value="FoxBattleCup">
+            <label class="field-label" for="placement-system">順位ポイント方式</label>
+            <select id="placement-system" class="text-field"><option value="algs">ALGS（標準）</option><option value="custom">カスタム</option></select>
+            <div id="custom-points" class="custom-points" hidden>
+              <p>順位ごとのポイントをカンマ区切りで入力</p>
+              <label class="sr-only" for="points-input">1位から20位のポイント</label>
+              <input id="points-input" class="text-field" type="text" value="12,9,7,5,4,3,3,2,2,2,1,1,1,1,1,0,0,0,0,0">
+            </div>
+            <div class="settings-note"><strong>チーム表示名</strong><p>APIが返したチーム名は下の順位表から編集できます。設定変更はこのページを開いている間だけ保持されます。</p></div>
+            <button class="btn outline reset-button" id="reset-all" type="button" disabled>集計をリセット</button>
+          </section>
+          <div class="privacy-note"><span class="privacy-mark" aria-hidden="true">i</span><div><strong>ローカル処理について</strong><p>JSONはこのブラウザー内だけで処理し、外部サーバーやブラウザー保存領域へは送信・保存しません。静的サイトからStats APIを直接呼び出すにはAPI側のCORS許可かサーバー中継が必要です。</p></div></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid">
+    <div><img class="footer-brand-image" src="assets/fbc-logo.png" alt="FoxBattleCup"><p>「やりたい」を「できる」にする。</p><p class="fine">Apex Legendsを中心としたオンラインeスポーツ大会</p></div>
+    <div><div class="footer-heading">EXPLORE</div><a href="news.html">ニュース</a><a href="tournaments.html">大会情報</a><a href="archive.html">過去開催</a><a href="aggregation.html">大会集計</a></div>
+    <div><div class="footer-heading">CONNECT</div><a href="entry.html">参加表明</a><a href="about.html">大会概要</a><a href="contact.html">お問い合わせ</a><a href="https://x.com/foxcup_official" rel="noopener noreferrer" target="_blank">公式X ↗</a></div>
+  </div><div class="container footer-bottom"><span>© FoxBattleCup. All rights reserved.</span><span>Community esports event / Unofficial fan-operated tournament</span></div></footer>
+  <script src="assets/site.js" defer></script>
+  <script src="assets/aggregation.js" defer></script>
+</body>
+</html>
