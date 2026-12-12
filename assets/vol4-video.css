@@ -1,0 +1,15 @@
+/* FoxBattleCup Vol.4 promotion video / only detail page */
+.vol4-video-section{scroll-margin-top:100px}
+.vol4-video-layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,.85fr);gap:26px;align-items:center}
+.vol4-video-shell{background:#03070c;border:1px solid #51647c;border-radius:14px;overflow:hidden;box-shadow:0 25px 60px #0006}
+.vol4-video-shell video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#060b12;object-fit:contain}
+.vol4-video-info{min-width:0;padding:12px 0}
+.vol4-video-label{display:inline-block;font:800 12px 'Barlow Condensed',sans-serif;letter-spacing:.16em;color:#ffb86d}
+.vol4-video-info h3{font-size:clamp(24px,2.5vw,34px);line-height:1.2;margin:12px 0 15px;color:#fff}
+.vol4-video-info>p{color:#c9d6e5;font-size:14px;line-height:1.9}
+.vol4-video-links{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:25px}
+.vol4-video-links .btn{max-width:100%;text-align:center}
+.vol4-video-textlink{font-size:12px;color:#a5dbe9;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
+.vol4-video-info .vol4-video-note{margin-top:19px;font-size:11px;color:#a5b7c9;line-height:1.7}
+@media(max-width:900px){.vol4-video-layout{grid-template-columns:1fr;gap:16px}.vol4-video-info{padding:5px 0}}
+@media(max-width:520px){.vol4-video-shell{border-radius:8px}.vol4-video-links .btn{width:100%}.vol4-video-info h3{font-size:25px}}
