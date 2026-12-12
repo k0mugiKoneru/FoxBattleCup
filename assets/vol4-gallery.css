@@ -1,0 +1,21 @@
+/* Vol.4 additional image sections — Version 5.7 */
+.vol4-extra-media{margin-top:clamp(38px,5vw,64px);border-top:1px solid rgba(184,202,222,.2);padding-top:34px}
+.vol4-extra-heading{margin-bottom:20px}
+.vol4-extra-heading h3{font-size:clamp(23px,3vw,32px);line-height:1.35;margin:8px 0 10px;color:#fff;letter-spacing:.015em}
+.vol4-extra-heading p{color:#c4d3e2;font-size:14px;line-height:1.85;margin:0}
+.vol4-extra-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.vol4-extra-card{max-width:1100px;width:100%;margin:0;padding:16px;border:1px solid #3c526c;background:#15283d;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.12)}
+.vol4-extra-card h4{font-size:clamp(18px,2vw,24px);color:#f4f8fd;margin:0 0 14px;padding-left:12px;border-left:4px solid #f4a15a;line-height:1.4}
+.vol4-extra-card a{display:block;border-radius:5px;overflow:hidden;background:#f2e4cd;outline-offset:4px}
+.vol4-extra-card a:focus-visible{outline:3px solid #6fdfea}
+.vol4-extra-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.vol4-extra-card figcaption{font-size:12px;color:#afc4d7;margin:12px 2px 1px;line-height:1.65}
+.vol4-system-media{margin-top:clamp(42px,6vw,70px);padding-top:32px;border-top:1px solid #43536a;scroll-margin-top:110px}
+.vol4-extra-media{scroll-margin-top:110px}
+@media(max-width:720px){
+  .vol4-extra-heading p{font-size:13px}
+  .vol4-extra-card{padding:9px;border-radius:8px}
+  .vol4-extra-card h4{font-size:17px;margin:2px 3px 12px}
+  .vol4-extra-gallery{gap:17px}
+  .vol4-extra-card figcaption{font-size:11px;margin:9px 3px 3px}
+}
