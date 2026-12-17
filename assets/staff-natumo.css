@@ -1,0 +1,95 @@
+/* FoxBattleCup Vol.3 featured MC: 夏撫（なつも） */
+.staff-credits--vol3 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.staff-role--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(190px, 30%) minmax(0, 1fr);
+  gap: clamp(20px, 3.5vw, 48px);
+  align-items: center;
+  padding: clamp(20px, 3vw, 34px);
+  background: linear-gradient(115deg, #122e47 0%, #101f35 72%, #0d1b2b 100%);
+}
+.staff-natumo-portrait {
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(94, 156, 199, .32);
+  border-radius: 12px;
+  background: radial-gradient(circle at 55% 38%, #2b507c 0%, #172e4d 45%, #0a1728 85%);
+  min-height: 360px;
+}
+.staff-natumo-portrait img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-height: 400px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.staff-natumo-body { min-width: 0; }
+.staff-natumo-body h4 { margin-bottom: 8px; }
+.staff-natumo-name {
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.45;
+}
+.staff-natumo-name span {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #91cfed;
+  vertical-align: middle;
+  padding: 4px 9px;
+  margin-left: 8px;
+  border: 1px solid rgba(145,207,237,.38);
+  border-radius: 99px;
+}
+.staff-natumo-description p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: #d4e1ed;
+  margin: 14px 0 0;
+}
+.staff-natumo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.staff-natumo-links a {
+  min-height: 44px;
+  padding: 11px 17px;
+  border: 1px solid rgba(111, 206, 237, .6);
+  border-radius: 7px;
+  background: #193c55;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #f5fbff;
+  text-decoration: none;
+  transition: background .2s, border-color .2s;
+}
+.staff-natumo-links a:hover,
+.staff-natumo-links a:focus-visible {
+  background: #25617d;
+  border-color: #90eaf1;
+}
+@media(max-width:980px) {
+  .staff-credits--vol3 { grid-template-columns: 1fr; }
+  .staff-role--featured { grid-column: auto; }
+}
+@media(max-width:700px) {
+  .staff-role--featured { grid-template-columns: 1fr; }
+  .staff-natumo-portrait { min-height: 0; height: 350px; }
+  .staff-natumo-portrait img { max-height: 340px; }
+  .staff-natumo-description p { font-size: 13px; }
+  .staff-natumo-links a { flex: 1 1 140px; gap: 12px; }
+}
