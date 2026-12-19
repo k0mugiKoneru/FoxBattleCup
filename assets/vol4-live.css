@@ -1,0 +1,38 @@
+/* FoxBattleCup Vol.4 / 2026-12-19 on-day announcement */
+.fbc-live-kicker{display:inline-flex;align-items:center;gap:.5rem;color:#ffe0a9;font-weight:800;letter-spacing:.07em;font-size:.9rem}
+.fbc-live-kicker::before{content:"";width:9px;height:9px;flex:none;border-radius:50%;background:#ffb44e;box-shadow:0 0 0 4px rgba(255,180,78,.15)}
+.fbc-live-intro{margin:14px 0;color:#edf5ff;font-size:1rem;line-height:1.9}
+.fbc-live-actions{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.fbc-live-actions .btn{justify-content:center;text-align:center;white-space:normal}
+.fbc-live-outline{border:1px solid rgba(255,255,255,.25);border-radius:12px;background:linear-gradient(125deg,#162c44,#101c2d);padding:24px}
+.fbc-live-outline h2{margin:.35em 0 .5em;font-size:clamp(1.4rem,3vw,2rem);line-height:1.45}
+.fbc-live-outline p{color:#d0dfed;line-height:1.85}
+.fbc-live-outline .fbc-live-roster{margin:20px 0 0}
+.fbc-live-roster{margin:20px 0 8px;padding:13px;background:rgba(255,255,255,.04);border:1px solid #42536a;border-radius:11px}
+.fbc-live-roster a{display:block}
+.fbc-live-roster img{display:block;width:100%;height:auto;border-radius:7px}
+.fbc-live-roster figcaption{color:#b3c9da;font-size:.86rem;margin-top:9px;line-height:1.6}
+.fbc-live-roster--preview{max-width:500px;margin-top:20px}
+.fbc-live-roster--preview img{width:100%;height:auto}
+.fbc-live-section{padding-top:42px;padding-bottom:48px;background:linear-gradient(130deg,#111c2f,#152a40);border-block:1px solid #34445d}
+.fbc-live-section h2{color:#fff;margin:8px 0 12px}
+.fbc-live-section .fbc-live-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);align-items:start;gap:26px}
+.fbc-live-section .fbc-live-grid .fbc-live-roster{margin:0}
+.fbc-live-article-roster{margin-top:28px}
+.fbc-live-article-roster img{display:block;width:100%;height:auto}
+.fbc-news-roster{margin:18px 0 15px;max-width:560px}
+.fbc-news-roster img{width:100%;height:auto;display:block;border-radius:7px}
+.fbc-news-roster figcaption{font-size:.85rem;opacity:.8;margin-top:8px}
+.fbc-today-tag{color:#fff!important;background:#af4a20!important;border-color:#d18750!important}
+.fbc-home-live-info{font-size:.95rem;font-weight:700;color:#ffe0a9;margin:9px 0}
+.fbc-live-link-inline{color:#ffe09a!important;text-decoration:underline;text-underline-offset:3px}
+.fbc-live-note{font-size:.9rem;color:#b6c5d5}
+@media(max-width:820px){
+  .fbc-live-section .fbc-live-grid{grid-template-columns:1fr}
+  .fbc-live-outline{padding:19px}
+  .fbc-live-actions .btn{width:100%}
+}
+@media(max-width:480px){
+  .fbc-live-roster{padding:6px}
+  .fbc-live-roster figcaption{font-size:.78rem}
+}

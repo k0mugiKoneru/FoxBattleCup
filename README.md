@@ -1,35 +1,42 @@
-# FoxBattleCup 公式サイト Ver.5.7 — Vol.4大会画像追加
+# FoxBattleCup 公式サイト Ver.5.9 — Vol.4 本日開催
 
-基準: 公式サイト Ver.5.6
-対象ページ: `tournament-vol4.html`
-公開URL: https://k0mugikoneru.github.io/FoxBattleCup/tournament-vol4.html
+更新日: 2026-12-19
 
-## 追加内容
+## 変更内容
 
-### 大会概要（`#overview`）
-- 優勝賞品：`assets/vol4-champion-trophy.webp`
-- マッチ毎の使用MAP：`assets/vol4-match-maps.webp`
-- 大会ポイント詳細：`assets/vol4-match-points.webp`
-- リマッチ条件：`assets/vol4-rematch-rules.webp`
+- TOP: Vol.4本日開催・14:45本配信開始予定・15:00第1試合開始予定の案内、最新ニュースを追加。
+- ニュース一覧: 「FoxBattleCup Vol.4 本日開催！ 本配信と全体ロースターを公開」を追加。
+- ニュース記事: `news-vol4-live.html` を新規作成。本配信リンク・ロースター掲載。
+- 大会タイトル: Vol.4カードを「本日開催」に変更。本配信リンクと全体ロースターを追加。
+- Vol.4詳細: 冒頭に本配信/ロースター案内セクションを追加。
+- 既存のエントリー締切表示、PV、MC紹介、ルール、ポイント（D:1pt）などは維持。
 
-### プロモーションビデオ下部（`#promotion`）
-- 大会使用映像システム紹介：`assets/vol4-vx-cast.webp`
+本配信: https://youtube.com/live/S8qq40taao8?feature=share
+公開予定URL:
+- https://k0mugikoneru.github.io/FoxBattleCup/news-vol4-live.html
+- https://k0mugikoneru.github.io/FoxBattleCup/tournament-vol4.html#live
 
-ページ内メニューにも「大会資料・賞品」「映像システム」へのリンクを追加しました。
-画像はタップ・クリックすると新しいタブで大きく確認できます。
-新規 CSS は `assets/vol4-gallery.css` です。
+## 更新ファイル
 
-## GitHub Pages への適用
+- `index.html`（上書き）
+- `news.html`（上書き）
+- `tournaments.html`（上書き）
+- `tournament-vol4.html`（上書き）
+- `news-vol4-live.html`（新規）
+- `assets/vol4-live.css`（新規）
+- `assets/vol4-team-roster.webp`（新規・提供画像をそのまま使用）
 
-1. GitHub更新用ZIPを展開します。
-2. `tournament-vol4.html` をリポジトリのルートへ上書きします。
-3. `assets/vol4-gallery.css` および `assets` フォルダ内の画像5枚を追加します。
-4. GitHubで Commit changes を実行します。
-5. 公開URLを開き、`Ctrl + F5` で更新を確認します。
+## GitHub Pagesへの反映
 
-## 注意事項
+ZIPを解凍し、GitHubの `k0mugikoneru/FoxBattleCup` リポジトリの最上位に
+上記HTMLを配置し、 `assets/` 以下の新規ファイルも同階層に配置してください。
+ZIPファイルやトップフォルダそのものを置くのではなく、中身をアップロードします。
+コミット後、GitHub Pagesの更新が反映されると閲覧可能になります。
 
-- ZIPファイル自体をリポジトリにアップロードせず、ZIPの中身を配置してください。
-- Ver.5.6 の動画ファイル、サムネイル、スタイルシートは既存のまま残してください。
-- 参加表明受付終了表示、Vol.4のD区分1pt、YouTube動画リンクは維持しています。
-- 画像表示のテストはローカルの参照・HTML構造確認済み。公開環境でのブラウザ表示は公開後に確認してください。
+## 注意
+
+- 配信の開始時刻14:45と第1試合開始15:00は予定時刻です。
+- ニュースと見出しの「本日開催」は2026年12月19日時点の表記です。
+  翌日以降は「開催しました／配信アーカイブ」などに更新してください。
+- 本配信のYoutubeリンクはユーザー提供URLです。
+- 実公開反映はまだ行っていません。
