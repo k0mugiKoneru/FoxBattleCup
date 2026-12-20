@@ -1,21 +1,13 @@
-FoxBattleCup official site update v6.1
+FoxBattleCup 公式サイト Ver.6.2 — Vol.4過去開催移動版
 
-更新内容:
-- FoxBattleCup Vol.4 大会閉幕・結果のお知らせ記事を追加
-- ニュース一覧を更新
-- TOPページの注目イベントとニュース欄を更新
-- TOURNAMENTSページのVol.4カードを大会結果表示に更新
-- tournament-vol4.html に大会結果・受賞情報を追加
-- 結果掲載用画像5点を assets 配下へ追加
+更新内容
+- archive.html : FoxBattleCup Vol.4を過去開催の先頭に追加（優勝・最多キル賞・配信リンク）
+- tournaments.html : Vol.4を開催予定から除外し、過去開催へのリンクを追加
+- index.html : 直近大会の実績紹介へ変更（過去開催・結果ニュース導線）
+- staff.html : Vol.4を開催予定から過去大会の担当者欄へ移動
+- assets/archive-results.css : 新しい過去開催カード用CSS
 
-GitHubへ反映するファイル:
-- index.html
-- news.html
-- news-vol4-result.html (新規追加)
-- tournament-vol4.html
-- tournaments.html
-- assets/vol4-result-champion-team13.webp
-- assets/vol4-result-prize-trophy.webp
-- assets/vol4-result-prize-maguro.webp
-- assets/vol4-result-most-kills-team19.webp
-- assets/vol4-result-prize-hyperx-mat.webp
+使用方法
+GitHubの FoxBattleCup リポジトリに、本ZIPを展開した各ファイルを同じ階層にアップロードしてください。
+README.md は説明書のためGitHubへアップロード不要です。
+Vol.4詳細・優勝画像・賞品画像・YouTubeアーカイブは既存Ver.6.1から引き継ぎます。
