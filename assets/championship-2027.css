@@ -118,3 +118,70 @@
 .fbc27-teaser .fbc27-button{margin-top:12px}
 @media(max-width:800px){.fbc27-home-inner{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.fbc27-button{transition:none}}
+
+
+/* Ver.6.4 Group A/B lottery entry & A-C conditions */
+.fbc27-page .fbc27-deadline-panel{
+  margin:24px 0 0;padding:23px 25px;border-radius:12px;
+  border:1px solid #e9b75c;background:linear-gradient(118deg,#45311a,#231a1b 70%);
+  box-shadow:inset 0 0 0 1px rgba(255,232,186,.08);
+}
+.fbc27-deadline-eyebrow{display:block;color:#f5d298;font-size:11px;font-weight:800;letter-spacing:.16em;margin-bottom:8px}
+.fbc27-page .fbc27-deadline-panel>strong{display:block;color:#fff3d4;font-size:clamp(22px,3vw,30px);line-height:1.4}
+.fbc27-page .fbc27-deadline-panel p{font-size:clamp(15px,1.8vw,19px);font-weight:800;margin:9px 0;color:#fff5e4;line-height:1.7}
+.fbc27-deadline-panel time{color:#ffd189}
+.fbc27-deadline-panel small{display:block;color:#dbcab4;font-size:12px;line-height:1.9}
+.fbc27-page .fbc27-card-deadline{
+  margin:0 0 17px;padding:13px 12px;border-left:3px solid #f1b966;
+  background:#ffdcaa13;font-size:12px;font-weight:750;color:#f9dec0;line-height:2;
+}
+.fbc27-card-deadline time{color:#fff5e5;font-size:13px;font-weight:800}
+.fbc27-table-note{display:block;color:#f5c990;font-size:11px;font-weight:700;white-space:nowrap;margin-top:3px}
+.fbc27-page .fbc27-group .fbc27-direct-form{
+  background:linear-gradient(105deg,#f6c979,#d68b35);color:#21140a!important;
+  margin-top:8px;font-size:12px;
+}
+.fbc27-page .fbc27-rules{background:#0e1421;border-top:1px solid #6e5539}
+.fbc27-rules-points{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0;
+}
+.fbc27-rules-points>div{padding:21px 22px;background:#1c2737;border:1px solid #6c5945;border-radius:9px}
+.fbc27-rules-points span{display:block;color:#f3bb74;font-weight:800;letter-spacing:.1em;font-size:12px;margin-bottom:7px}
+.fbc27-rules-points strong{display:block;color:#ffe4b9;font-size:17px;line-height:1.65}
+.fbc27-rules-points p{color:#c7cccf;font-size:13px;line-height:1.85;margin:6px 0 0}
+.fbc27-rule-panel{padding:clamp(19px,3vw,30px);margin:28px 0;background:#1e222d;border:1px solid #806246;border-radius:10px}
+.fbc27-rule-panel h3{margin:0 0 12px;font-size:clamp(19px,2.2vw,25px);color:#ffe1ad}
+.fbc27-rule-panel>p{line-height:2;font-size:14px;color:#d6d1ca}
+.fbc27-rule-panel .fbc27-table-scroll{margin:18px 0 12px}
+.fbc27-rule-table{min-width:460px}
+.fbc27-rule-note{font-size:12px!important;color:#d4bca1!important}
+.fbc27-rule-images{display:grid;grid-template-columns:1fr;gap:24px}
+.fbc27-rule-image{margin:0;padding:12px;background:#191e29;border:1px solid #6d5037;border-radius:9px}
+.fbc27-rule-image a{display:block;overflow:hidden;border-radius:4px;outline-offset:4px}
+.fbc27-rule-image img{display:block;width:100%;height:auto}
+.fbc27-rule-image figcaption{font-size:13px;line-height:1.8;color:#d3b894;padding:12px 5px 2px}
+.fbc27-coach{background:#182638;border:1px solid #405b73;border-radius:10px;padding:25px 28px;margin-top:24px}
+.fbc27-coach h3{font-size:20px;margin:0 0 9px}
+.fbc27-coach p{font-size:14px;line-height:2;color:#d7dde4;margin:0}
+.fbc27-page .fbc27-footnote{margin-top:15px}
+/* Entry homepage, in normal FBC page layout */
+.fbc27-entry-portal{background:linear-gradient(130deg,#161b27,#33241b);border-bottom:1px solid #886034}
+.fbc27-entry-portal>div>p{color:#d8d2c7;font-size:15px;line-height:1.9}
+.fbc27-entry-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:25px}
+.fbc27-entry-cards article{min-width:0;background:#181f2d;border:1px solid #8a6a42;border-radius:10px;padding:24px}
+.fbc27-entry-cards h3{font-size:26px;line-height:1.5;color:#f9dfb3;margin:8px 0}
+.fbc27-entry-cards p{line-height:1.95;color:#d5d9df;font-size:14px}
+.fbc27-entry-cards p strong{color:#ffce76}
+.fbc27-entry-cards p time{font-weight:800;font-size:16px;color:#fff3d6}
+.fbc27-entry-cards .fbc27-actions{justify-content:flex-start;flex-wrap:wrap}
+.fbc27-entry-cards .fbc27-button{font-size:12px;min-height:43px;padding:10px 15px}
+.fbc27-entry-portal .fbc27-entry-caution{margin-top:17px;font-size:12px;color:#d2c4b2}
+.fbc27-home-entry-note{color:#f0ce96!important;font-weight:750}
+@media(max-width:700px){
+  .fbc27-rules-points,.fbc27-entry-cards{grid-template-columns:1fr}
+  .fbc27-rule-panel{padding:16px}
+  .fbc27-rule-image{padding:6px}
+  .fbc27-rule-image figcaption{font-size:12px}
+  .fbc27-coach{padding:20px}
+  .fbc27-entry-cards article{padding:19px}
+}

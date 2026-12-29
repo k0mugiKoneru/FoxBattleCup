@@ -1,13 +1,24 @@
-FoxBattleCup 公式サイト Ver.6.2 — Vol.4過去開催移動版
+FoxBattleCup Web v6.4 - Championship 2027 Group A/B エントリー更新
 
 更新内容
-- archive.html : FoxBattleCup Vol.4を過去開催の先頭に追加（優勝・最多キル賞・配信リンク）
-- tournaments.html : Vol.4を開催予定から除外し、過去開催へのリンクを追加
-- index.html : 直近大会の実績紹介へ変更（過去開催・結果ニュース導線）
-- staff.html : Vol.4を開催予定から過去大会の担当者欄へ移動
-- assets/archive-results.css : 新しい過去開催カード用CSS
+・Group A 抽選エントリー公開：2027年2月5日（金）23:59締切
+  https://forms.gle/aWX4YNZFAhH2Pf7d6
+・Group B 抽選エントリー公開：2027年4月9日（金）23:59締切
+  https://forms.gle/hv6PKAesgr3PNPDm6
+・Group A〜C 参加条件およびコーチ枠（添付の公式画像2枚）を追加
+・Group C のフォームは未公開のまま
+・Championship 2027 告知ページ、TOP、大会タイトル、参加表明ページの表示を更新
+・Vol.4詳細や大会結果など、他のページは変更なし
 
-使用方法
-GitHubの FoxBattleCup リポジトリに、本ZIPを展開した各ファイルを同じ階層にアップロードしてください。
-README.md は説明書のためGitHubへアップロード不要です。
-Vol.4詳細・優勝画像・賞品画像・YouTubeアーカイブは既存Ver.6.1から引き継ぎます。
+GitHub Pagesへのアップロード方法
+・このZIPを解凍します。
+・中のHTMLファイル7個をリポジトリのルートに上書きします。
+・assets/championship-2027.css を上書きします。
+・assets/championship-2027-conditions.webp と assets/championship-2027-coach.webp を新規追加します。
+・GitHub上でCommit changesします。
+・README.md はアップロード不要です。
+
+注意
+・2027年Group A〜Cでのシルバー以下は2ptと公式資料に記載されています。
+・Googleフォーム自体の開閉はGitHub Pages上から制御できません。
+・抽選結果の連絡方法などは各フォームまたは運営案内をご確認ください。
